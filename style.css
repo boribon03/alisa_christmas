@@ -55,7 +55,7 @@ p
     margin-bottom: 100px;
 }
 
-.menu row
+.menu a
 {
     color: #3A4163;
     font-family: 'monday';
@@ -63,9 +63,11 @@ p
     padding: 15px;
     background:  #FFFFFF;
     border-radius: 25px;
+    text-decoration: none;
+
 }
 
-.menu row:hover, row:active
+.menu a:hover, a:active
 {
     color: white;
     background-color: #3A4163;
