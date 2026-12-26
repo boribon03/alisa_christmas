@@ -1,9 +1,11 @@
-<!-- Display the countdown timer in an element -->
-<p id="demo"></p>
+
+<!DOCTYPE html>
+<html>
+<link rel="stylesheet" href="../style.css">
 
 <script>
 // Set the date we're counting down to
-var countDownDate = new Date("Jan 5, 2030 15:37:25").getTime();
+var countDownDate = new Date("May 8, 2026 23:30:13").getTime();
 
 // Update the count down every 1 second
 var x = setInterval(function() {
@@ -12,7 +14,7 @@ var x = setInterval(function() {
   var now = new Date().getTime();
 
   // Find the distance between now and the count down date
-  var distance = countDownDate - now;
+  var distance = now - countDownDate;
 
   // Time calculations for days, hours, minutes and seconds
   var days = Math.floor(distance / (1000 * 60 * 60 * 24));
@@ -21,8 +23,112 @@ var x = setInterval(function() {
   var seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
   // Display the result in the element with id="demo"
-  document.getElementById("demo").innerHTML = days + "d " + hours + "h "
-  + minutes + "m " + seconds + "s ";
+  document.getElementById("days").textContent = days;
+  document.getElementById("hours").textContent = hours;
+  document.getElementById("minutes").textContent = minutes;
+  document.getElementById("seconds").textContent = seconds;
 
 }, 1000);
 </script>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Love counter</title>
+</head>
+
+<body>
+    <h1 style="margin: 75px;">Madly in love for</h1>
+
+  <div class="counter">
+    <div class="box">
+      <span id="days"> 0 </span>
+        <p> days </p>
+    </div>
+
+    <div class="box">
+      <span id="hours"> 0 </span>
+        <p> hours </p>
+    </div>
+    
+    <div class="box">
+      <span id="minutes"> 0 </span>
+        <p> minutes </p>
+    </div>
+
+    <div class="box">
+      <span id="seconds"> 0 </span>
+        <p style="font-size: 200%; margin: 0;"> seconds </p>
+    </div>
+
+  </div>
+
+
+<svg class="heart">
+  <use xlink:href="#heart">
+    <symbol id="heart" viewBox="0 0 20 18">
+        <g transform="translate(-2 -3)">
+            <path d="m13.35 20.13c-.76.69-1.93.69-2.69-.01l-.11-.1c-5.25-4.75-8.68-7.86-8.55-11.74.06-1.7.93-3.33 2.34-4.29 2.64-1.8 5.9-.96 7.66 1.1 1.76-2.06 5.02-2.91 7.66-1.1 1.41.96 2.28 2.59 2.34 4.29.14 3.88-3.3 6.99-8.55 11.76z"></path>
+        </g>
+    </symbol>
+  </use>
+</svg>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+<!--
+From https://ackee.electerious.com/
+-->
+
+<style>
+.heart {
+  width: 100px;
+  height: 100px;
+  fill: #EDF3FB;
+  margin: 50px 300px;
+  -webkit-animation: heart 1s linear infinite;
+  animation: heart 1s linear infinite;
+}
+
+@-webkit-keyframes heart {
+ 0% {
+  transform:scale(1)
+ }
+ 14% {
+  transform:scale(1.2)
+ }
+ 28% {
+  transform:scale(1)
+ }
+ 42% {
+  transform:scale(1.2)
+ }
+ 70% {
+  transform:scale(1)
+ }
+}
+@keyframes heart {
+ 0% {
+  transform:scale(1)
+ }
+ 14% {
+  transform:scale(1.2)
+ }
+ 28% {
+  transform:scale(1)
+ }
+ 42% {
+  transform:scale(1.2)
+ }
+ 70% {
+  transform:scale(1)
+ }
+}
+</style>

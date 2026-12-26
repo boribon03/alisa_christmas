@@ -11,8 +11,6 @@ h1
     font-family : 'vegan';
     font-size: 400%;
     margin: 150px;
-
-
 }
 
 h3
@@ -64,7 +62,6 @@ p
     background:  #FFFFFF;
     border-radius: 25px;
     text-decoration: none;
-
 }
 
 .menu a:hover, a:active
@@ -95,3 +92,85 @@ format('truetype');
     src: url('src/CuteFont-Regular.otf')
     format('truetype');
 }
+
+
+@font-face{
+
+    font-family : 'num';
+    src: url(src/GaelleNumber3.ttf)
+    format('truetype');
+}
+
+.counter
+{
+border: 10px solid #3A4163;
+background: #EDF3FB;
+/* padding: 10px; */
+border-radius: 25px;
+display: grid;
+gap: 5px;
+margin: 10 auto;
+max-width: 700px;
+height: 350px;
+grid-template-columns: repeat(2, 1fr);
+}
+
+.box
+{
+background: #5AA8D6;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+border-radius: 25px;
+margin: 10px;
+}
+
+.counter span
+{
+   font-family: 'num';
+   font-size: 400%;
+   font-weight: bold;
+   color:#EDF3FB;
+   text-align: center;
+   margin: 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
